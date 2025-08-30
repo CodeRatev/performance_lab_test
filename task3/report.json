@@ -1,0 +1,84 @@
+{
+    "tests": [
+        {
+            "id": 2,
+            "title": "Basic test",
+            "value": "passed"
+        },
+        {
+            "id": 41,
+            "title": "Debug",
+            "value": "passed"
+        },
+        {
+            "id": 73,
+            "title": "Load test",
+            "value": "passed",
+            "values": [
+                {
+                    "id": 345,
+                    "title": "High load",
+                    "value": "passed",
+                    "values": [
+                        {
+                            "id": 230,
+                            "title": "Rate",
+                            "values": [
+                                {
+                                    "id": 234,
+                                    "title": "400",
+                                    "value": "passed"
+                                },
+                                {
+                                    "id": 653,
+                                    "title": "500",
+                                    "value": "passed"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": 110,
+                    "title": "Endurance test",
+                    "value": "failed",
+                    "values": [
+                        {
+                            "id": 261,
+                            "title": "Duration",
+                            "values": [
+                                {
+                                    "id": 238,
+                                    "title": "Long run",
+                                    "value": "passed"
+                                },
+                                {
+                                    "id": 690,
+                                    "title": "Okey",
+                                    "value": "failed"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 122,
+            "title": "Compliance test",
+            "value": "failed",
+            "values": [
+                {
+                    "id": 5321,
+                    "title": "Privacy",
+                    "value": "passed"
+                },
+                {
+                    "id": 5322,
+                    "title": "Availability",
+                    "value": "failed"
+                }
+            ]
+        }
+    ]
+}
